@@ -1,0 +1,63 @@
+<!DOCTYPE html><html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WebCraft Studio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+</head>
+<body class="bg-gray-50 text-gray-800 transition-colors duration-300">
+  <header class="sticky top-0 bg-white/80 dark:bg-gray-900/80 backdrop-blur border-b border-gray-200 dark:border-gray-700 flex justify-between items-center px-4 py-3">
+    <div class="font-bold text-lg flex items-center gap-2"><i class="fa-solid fa-rocket"></i> WebCraft Studio</div>
+    <nav class="hidden md:flex gap-4">
+      <a href="#features">Keunggulan</a>
+      <a href="#about">Tentang</a>
+      <a href="#portfolio">Portofolio</a>
+      <a href="#contact">Kontak</a>
+    </nav>
+    <label class="switch cursor-pointer">
+      <input type="checkbox" id="darkToggle" class="hidden">
+      <div class="w-10 h-5 bg-gray-300 rounded-full relative transition">
+        <div class="absolute left-0.5 top-0.5 w-4 h-4 bg-white rounded-full transition-transform"></div>
+      </div>
+    </label>
+  </header>  <section id="home" class="max-w-4xl mx-auto p-8 text-center" data-aos="fade-up">
+    <h1 class="text-3xl font-bold mb-4">Bikin Website Keren untuk Bisnis Anda</h1>
+    <p>Kami bantu Anda hadir online dengan cepat, elegan, dan performa solid. Termasuk hosting gratis di GitHub Pages, animasi scrolling, dan dark mode interaktif.</p>
+  </section>  <section id="features" class="max-w-5xl mx-auto p-8">
+    <h2 class="text-2xl font-semibold mb-6">Keunggulan</h2>
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="p-6 rounded-xl shadow bg-white dark:bg-gray-800" data-aos="fade-up"><i class="fa-brands fa-github text-xl"></i> Hosting Gratis di GitHub</div>
+      <div class="p-6 rounded-xl shadow bg-white dark:bg-gray-800" data-aos="fade-up"><i class="fa-solid fa-scroll text-xl"></i> Animasi Scrolling Halus</div>
+      <div class="p-6 rounded-xl shadow bg-white dark:bg-gray-800" data-aos="fade-up"><i class="fa-solid fa-moon text-xl"></i> Dark Mode Interaktif</div>
+    </div>
+  </section>  <section id="about" class="max-w-5xl mx-auto p-8 grid md:grid-cols-2 gap-8 items-center" data-aos="fade-up">
+    <div>
+      <h2 class="text-2xl font-semibold mb-4">Tentang Saya</h2>
+      <p>Halo! Saya pembuat website yang fokus pada performa, aksesibilitas, dan detail visual.</p>
+    </div>
+    <img src="https://placehold.co/160x160/png" alt="Foto Profil" class="rounded-full mx-auto">
+  </section>  <section id="portfolio" class="max-w-5xl mx-auto p-8">
+    <h2 class="text-2xl font-semibold mb-6">Proyek Terbaru</h2>
+    <div class="grid md:grid-cols-2 gap-6">
+      <div class="p-6 rounded-xl shadow bg-white dark:bg-gray-800" data-aos="fade-up">Coffee Co. – Landing Page</div>
+      <div class="p-6 rounded-xl shadow bg-white dark:bg-gray-800" data-aos="fade-up">FitTrack – App Website</div>
+    </div>
+  </section>  <section id="contact" class="max-w-5xl mx-auto p-8 text-center" data-aos="fade-up">
+    <h2 class="text-2xl font-semibold mb-4">Kontak</h2>
+    <p class="mb-4">Klik tombol di bawah ini untuk langsung chat via WhatsApp:</p>
+    <a href="https://wa.me/6282124643404" target="_blank" class="inline-flex items-center gap-2 px-6 py-3 bg-green-500 text-white rounded-full hover:bg-green-600 transition">
+      <i class="fa-brands fa-whatsapp text-xl"></i> Chat WhatsApp
+    </a>
+  </section>  <footer class="text-center p-6 border-t border-gray-200 dark:border-gray-700">
+    © 2025 — All rights reserved.
+  </footer>  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>  <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/js/all.min.js"></script>  <script>
+    AOS.init({ duration: 800 });
+    const toggle = document.getElementById('darkToggle');
+    const body = document.body;
+    const header = document.querySelector('header');
+    toggle.addEventListener('change', () => {
+      body.classList.toggle('dark', toggle.checked);
+    });
+  </script></body>
+</html>
